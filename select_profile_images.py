@@ -24,9 +24,9 @@ PART_RE = re.compile(r'''
   |\bmotor\b|spring\ guide|\bspring\b|inner\ barrel|outer\ barrel|barrel
   |suppressor|silencer|handguard|hand\ guard|\brail\b|\bmount\b|\bsling\b
   |trigger|selector|charging\ handle|buffer\ tube|\breceiver\b|\bvalve\b
-  |magazine|\bmag\b|loader|seal|gasket|o-?ring|\bscrew\b|\bpin\b|shim|bushing
+  |magazine|\bmag\b|loader|seal|gasket|o-?\s*ring|\bscrew\b|\bpin\b|shim|bushing
   |magwell|sear|slide|\bhammer\b|strut|latch|\bcover\b|\bbolt\b|gear\ set
-  |\bstock\b|\bbuffer\b|\barm\b
+  |\bstock\b|\bbuffer\b|\barm\b|bipod|cartridge|\bshells?\b|tripod|\bcase\b
   |kit|spare|\bparts?\b|adaptor|adapter|pouch|battery|holster|optic|\bscope\b
 ''', re.I | re.X)
 # Whole-gun nouns. Only these, found outside parentheses and before any
@@ -44,6 +44,8 @@ IMAGE_OVERRIDES = [
     ('DE-GBB-G108A-02-8.5-TAN', 3),
     ('DE-GBB-G108A-02-8.5-BK', 3),
     ('GHK-GBB-MK12-V3', 3),
+    # image 3 is a tight crop (stock only, no muzzle); image 4 shows the whole rifle
+    ('SAL-GBB-S001-3E-SB-DE', 4),
 ]
 
 

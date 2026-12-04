@@ -22,10 +22,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from expand_catalog import image_ok                     # noqa: E402
 from select_profile_images import (                     # noqa: E402
-    ROOT, DATA, fetch, gallery_urls, make_tilt, score_image,
+    ROOT, DATA, IMAGE_OVERRIDES, fetch, gallery_urls, make_tilt, score_image,
 )
 
 PRODUCTS = DATA
+
+
+def override_index(p):
+    """An explicit per-SKU gallery pick wins over the blanket `-3L` guess."""
+    blob = f"{p.get('sku') or ''} {p.get('url') or ''} {p.get('name') or ''}".lower()
+    for key, idx in IMAGE_OVERRIDES:
+        if key.lower() in blob and idx != 3:
+            return idx
+    return None
 
 THIRD_RE = re.compile(r'-(\d)L([a-z]?)\.(jpe?g|png)$', re.I)
 
@@ -49,6 +58,17 @@ def rebuild(p):
     path = os.path.join(ROOT, p['tilt'])
     src = p.get('profile_source') or p.get('src_image') or p.get('image')
     tried = []
+
+    forced = override_index(p)
+    if forced:
+        try:
+            urls = gallery_urls(p['url'], p.get('src_image') or p.get('image'))
+            u = urls[forced - 1]
+            data = fetch(u)
+            if make_tilt(data, path):
+                return forced, u, 'override'
+        except Exception:
+            pass
 
     # 1. -3L derived from the current source
     cand = third_of(src)
