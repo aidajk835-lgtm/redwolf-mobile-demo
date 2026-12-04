@@ -773,8 +773,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/T/M/TM-4952839144027-1L.jpg",
    "bought": 100,
    "pistol": false,
-   "profile_index": 1,
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/T/M/TM-4952839144027-1L.jpg",
+   "profile_index": 3,
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/T/M/TM-4952839144027-3L.jpg",
    "profile_metrics": [
     2.76,
     0.018,
@@ -1016,8 +1016,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF5-LXM148-BK01-4L.jpg",
    "bought": 200,
    "sku": "VF5-LXM148-BK01",
-   "profile_index": 4,
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF5-LXM148-BK01-4L.jpg",
+   "profile_index": 3,
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF5-LXM148-BK01-3L.jpg",
    "profile_metrics": [
     2.82,
     -0.054,
@@ -1039,8 +1039,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/P/A/PAG0400-B-001-4L.jpg",
    "bought": 20,
    "pistol": false,
-   "profile_index": 4,
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/P/A/PAG0400-B-001-4L.jpg",
+   "profile_index": 3,
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/P/A/PAG0400-B-001-3L.jpg",
    "profile_metrics": [
     2.14,
     -0.006,
@@ -5114,9 +5114,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-LHK416A5-BK04-1La.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-LHK416A5-BK04-2La.jpg",
-   "profile_index": 2,
+   "profile_index": 3,
    "bought": 500,
-   "sku": "VF2-LHK416A5-BK04"
+   "sku": "VF2-LHK416A5-BK04",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF2-LHK416A5-BK04-3L.jpg"
   },
   {
    "id": "c80fa5ee7e",
@@ -5681,9 +5682,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-AK105-BK81-1La.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-AK105-BK81-2La.jpg",
-   "profile_index": 2,
+   "profile_index": 3,
    "bought": 500,
-   "sku": "VF2-AK105-BK81"
+   "sku": "VF2-AK105-BK81",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF2-AK105-BK81-3L.jpg"
   },
   {
    "id": "7561a80033",
@@ -5704,9 +5706,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-AK105-TAC-BK81-1La.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-AK105-TAC-BK81-2La.jpg",
-   "profile_index": 2,
+   "profile_index": 3,
    "bought": 50,
-   "sku": "VF2-AK105-TAC-BK81"
+   "sku": "VF2-AK105-TAC-BK81",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF2-AK105-TAC-BK81-3L.jpg"
   },
   {
    "id": "7c2c42f974",
@@ -6963,10 +6966,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/A/SAL-GBB-S001-3E-SB-DE-1L.jpg",
    "source3": null,
-   "profile_index": 4,
+   "profile_index": 3,
    "bought": 20,
    "sku": "SAL-GBB-S001-3E-SB-DE",
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/S/A/SAL-GBB-S001-3E-SB-DE-4L.jpg"
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/S/A/SAL-GBB-S001-3E-SB-DE-3L.jpg"
   },
   {
    "id": "1026498c8c",
@@ -8094,10 +8097,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/A/SAL-GBB-S001-2A-SB-BK-1L.jpg",
    "source3": null,
-   "profile_index": 1,
+   "profile_index": 3,
    "bought": 20,
    "sku": "SAL-GBB-S001-2A-SB-BK",
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/S/A/SAL-GBB-S001-2A-SB-BK-1L.jpg"
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/S/A/SAL-GBB-S001-2A-SB-BK-3L.jpg"
   },
   {
    "id": "2e8191cdea",
@@ -10179,9 +10182,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/D/B/DB-SPR-101A-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/D/B/DB-SPR-101A-2L.jpg",
-   "profile_index": 2,
+   "profile_index": 3,
    "bought": 100,
-   "sku": "DB-SPR-101A"
+   "sku": "DB-SPR-101A",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/D/B/DB-SPR-101A-3L.jpg"
   },
   {
    "id": "d82101691b",
@@ -11685,9 +11689,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-LAR-BK81-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF2-LAR-BK81-2L.jpg",
-   "profile_index": 2,
+   "profile_index": 3,
    "bought": 100,
-   "sku": "VF2-LAR-BK81"
+   "sku": "VF2-LAR-BK81",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/F/VF2-LAR-BK81-3L.jpg"
   },
   {
    "id": "9d0d8d4bed",
@@ -19707,7 +19712,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimg3dmext-bi-1-0001-1l.jpg",
    "profile_index": 1,
    "bought": 20,
-   "sku": "3DMEXT-BI-1-0001"
+   "sku": "3DMEXT-BI-1-0001",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/h/t/httpimg3.redwolfairsoft.comuploadproductimg3dmext-bi-1-0001-1l.jpg"
   },
   {
    "id": "6882bcf911",
@@ -24949,8 +24955,8 @@
    "source3": null,
    "bought": 500,
    "pistol": false,
-   "profile_index": 4,
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0004-4La.jpg",
+   "profile_index": 3,
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0004-3La.jpg",
    "profile_metrics": null,
    "discount": null,
    "shortName": "RWA Battle Arms Development B.A.D. Authority Elite MWS GBBR (by Guns Modify)",
@@ -24974,8 +24980,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0005-4La.jpg",
    "bought": 20,
    "pistol": false,
-   "profile_index": 4,
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0005-4La.jpg",
+   "profile_index": 3,
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0005-3La.jpg",
    "profile_metrics": [
     3.12,
     0.089,
@@ -25034,7 +25040,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/I/VIVA-RANCH-BOYII-BK-1Lb.jpg",
    "profile_index": 1,
    "bought": 500,
-   "sku": "VIVA-RANCH-BOYII-BK"
+   "sku": "VIVA-RANCH-BOYII-BK",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/V/I/VIVA-RANCH-BOYII-BK-1Lb.jpg"
   },
   {
    "id": "80acca0f19",
@@ -27442,7 +27449,8 @@
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgprig000087-1l.jpg",
    "profile_index": 1,
    "bought": 50,
-   "sku": "PRIG000087"
+   "sku": "PRIG000087",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/h/t/httpimg3.redwolfairsoft.comuploadproductimgprig000087-1l.jpg"
   },
   {
    "id": "3f49f8a00d",
