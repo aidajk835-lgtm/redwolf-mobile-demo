@@ -17,6 +17,25 @@ PISTOL_RE = re.compile(r'pistol|hi.?capa|1911|glock|p38|mk23|usp|m9|beretta|revo
 MAGAZINE_RE = re.compile(r'magazines?', re.I)
 GUN_RE = re.compile(r'pistol|rifle|smg|sbr|model gun|sniper|shotgun|revolver|grenade launcher|machine gun|lmg|bullpup|carbine|pdw|\bvks\b|barret|\bsrs\b|\bdmr\b|\bm4\b|\bak\d+|hk\d+', re.I)
 NON_GUN_RE = re.compile(r'magazine|vest|loader|rail|kit|adaptor|pouch|battery|holster|mask|glove|helmet|apparel|optic|speed loader|\bbb\b', re.I)
+# Component / spare-part nouns. A product whose name is *about* one of these is an
+# accessory, even when the name cites a gun model it fits ("... for Tokyo Marui M4 AEG").
+PART_RE = re.compile(r'''
+    gearbox|gear\ box|engine|nozzle|hop.?up|bucking|piston|cylinder|tappet|mosfet
+  |\bmotor\b|spring\ guide|\bspring\b|inner\ barrel|outer\ barrel|barrel
+  |suppressor|silencer|handguard|hand\ guard|\brail\b|\bmount\b|\bsling\b
+  |trigger|selector|charging\ handle|buffer\ tube|\breceiver\b|\bvalve\b
+  |magazine|\bmag\b|loader|seal|gasket|o-?ring|\bscrew\b|\bpin\b|shim|bushing
+  |magwell|sear|slide|\bhammer\b|strut|latch|\bcover\b|\bbolt\b|gear\ set
+  |\bstock\b|\bbuffer\b|\barm\b
+  |kit|spare|\bparts?\b|adaptor|adapter|pouch|battery|holster|optic|\bscope\b
+''', re.I | re.X)
+# Whole-gun nouns. Only these, found outside parentheses and before any
+# "for ..." compatibility clause, mean the listing is a firearm.
+WHOLE_GUN_RE = re.compile(r'''
+    \brifles?\b|\bpistols?\b|\bsmg\b|\bsbr\b|model\ gun|\bsniper\b|\bshotgun\b
+  |\brevolver\b|grenade\ launcher|machine\ gun|\blmg\b|bullpup|\bcarbine\b|\bpdw\b
+  |\bgbb\b|\bgbbr\b|\baeg\b|airsoft\ gun
+''', re.I | re.X)
 LONG_RE = re.compile(r'rifle|smg|sniper|shotgun|grenade launcher|machine gun|lmg|bullpup|carbine|pdw|bren|thompson|groza|p90|mp5|mp7|scar|hk416|ak74|m4|ar-?15|vks|barret|srs|mws|sbr|dmr|\b416\b', re.I)
 IMAGE_OVERRIDES = [
     ('NOVH-SSP1-GBB', 2),
@@ -28,8 +47,52 @@ IMAGE_OVERRIDES = [
 ]
 
 
+def _head(name):
+    """The part of a product name that describes the product itself.
+
+    Drops parenthetical qualifiers, any fitment tail after "for ..." / "w/ ...",
+    and any " - variant" tail once a firearm noun has already appeared. So
+    "ARES HPA Engine Gearbox Set V2 for Tokyo Marui / Ares M4 AEG Series (Gen 2)"
+    reduces to "ARES HPA Engine Gearbox Set V2" - the M4 is only a compatibility note.
+    """
+    base = re.sub(r'\([^)]*\)|\[[^\]]*\]', ' ', name)
+    base = re.split(r'\s+(?:for|with)\s+|\s+w/\s*', base, maxsplit=1, flags=re.I)[0]
+    head, sep, tail = base.partition(' - ')
+    if sep and WHOLE_GUN_RE.search(head):
+        base = head
+    return re.sub(r'\s+', ' ', base).strip()
+
+
+def _last_match(rx, text):
+    last = None
+    for m in rx.finditer(text):
+        last = m.end()
+    return last
+
+
 def is_gun_product(name):
-    return bool(GUN_RE.search(name)) and not bool(NON_GUN_RE.search(name))
+    """True only when the listing is a whole firearm, not a part that fits one.
+
+    Compares where the firearm noun and the component noun appear: whichever comes
+    later in the name is what the product actually is. "... GBB Hop Up Set" is a
+    part, "... GBB Airsoft Rifle" is a rifle, and "... Spring Airsoft Pistol" is a
+    pistol despite the word "spring".
+    """
+    head = _head(name)
+    if not head:
+        return False
+    # checked against the head only: "Pistol w/ Conversion Kit" is still a pistol
+    if NON_GUN_RE.search(head):
+        return False
+    gun_at = _last_match(WHOLE_GUN_RE, head)
+    part_at = _last_match(PART_RE, head)
+    if gun_at is None and part_at is None:
+        return bool(GUN_RE.search(head))
+    if part_at is None:
+        return True
+    if gun_at is None:
+        return False
+    return gun_at > part_at
 
 
 def is_handgun_product(name):
