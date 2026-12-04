@@ -49,6 +49,10 @@ IMAGE_OVERRIDES = [
     ('DE-GBB-G108A-02-8.5-TAN', 3),
     ('DE-GBB-G108A-02-8.5-BK', 3),
     ('GHK-GBB-MK12-V3', 3),
+    # image 1 is the only clean flat left-facing profile; image 3 is a receiver close-up
+    ('AG-LT-MK1GBB', 1),
+    # image 1 is left-facing and clean; image 3 is a right-facing 3/4 view
+    ('RWAGUM-GR-01-0004', 1),
     # image 3 is a tight crop (stock only, no muzzle); image 4 shows the whole rifle
     ('SAL-GBB-S001-3E-SB-DE', 4),
 ]

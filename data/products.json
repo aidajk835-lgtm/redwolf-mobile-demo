@@ -24965,8 +24965,8 @@
    "source3": null,
    "bought": 500,
    "pistol": false,
-   "profile_index": 3,
-   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0004-3La.jpg",
+   "profile_index": 1,
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/R/W/RWAGUM-GR-01-0004-1La.jpg",
    "profile_metrics": null,
    "discount": null,
    "shortName": "RWA Battle Arms Development B.A.D. Authority Elite MWS GBBR (by Guns Modify)",
@@ -25332,9 +25332,10 @@
    "gun": true,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/A/G/AG-LT-MK1GBB-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/A/G/AG-LT-MK1GBB-3L.jpg",
-   "profile_index": 3,
+   "profile_index": 1,
    "bought": 200,
-   "sku": "AG-LT-MK1GBB"
+   "sku": "AG-LT-MK1GBB",
+   "profile_source": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/A/G/AG-LT-MK1GBB-1L.jpg"
   },
   {
    "id": "b3df054e02",
