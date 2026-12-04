@@ -24,6 +24,7 @@ IMAGE_OVERRIDES = [
     ('STR-MX-03', 3),
     ('DE-GBB-G108A-02-8.5-TAN', 3),
     ('DE-GBB-G108A-02-8.5-BK', 3),
+    ('GHK-GBB-MK12-V3', 3),
 ]
 
 
