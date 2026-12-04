@@ -26,7 +26,8 @@ PART_RE = re.compile(r'''
   |trigger|selector|charging\ handle|buffer\ tube|\breceiver\b|\bvalve\b
   |magazine|\bmag\b|loader|seal|gasket|o-?\s*ring|\bscrew\b|\bpin\b|shim|bushing
   |magwell|sear|slide|\bhammer\b|strut|latch|\bcover\b|\bbolt\b|gear\ set
-  |\bstock\b|\bbuffer\b|\barm\b|bipod|cartridge|\bshells?\b|tripod|\bcase\b
+  |\bstock\b|\bbuffer\b|\barm\b|bipod|cartridge|\bshells?\b|tripod|\bcase\b|tracer
+  |rifle\s?scope|rifle\s?cope|\bscope\b|\bgrip\b|forend|safety|\bsafty\b|\brod\b|\bplate\b|\blight\b
   |kit|spare|\bparts?\b|adaptor|adapter|pouch|battery|holster|optic|\bscope\b
 ''', re.I | re.X)
 # Whole-gun nouns. Only these, found outside parentheses and before any

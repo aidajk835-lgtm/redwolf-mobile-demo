@@ -6314,15 +6314,16 @@
    "old": 529.99,
    "discount": 15,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/E/V/EVG-1608C-BK-1L.jpg",
-   "tilt": "assets/products/c71ab4ba78_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/E/V/EVG-1608C-BK-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/E/V/EVG-1608C-BK-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 200,
-   "sku": "EVG-1608C-BK"
+   "sku": "EVG-1608C-BK",
+   "profile_source": null
   },
   {
    "id": "b6115e21a7",
@@ -9392,13 +9393,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/5/K/5KU-GB-600-BK-1L.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/5/K/5KU-GB-600-BK-1L.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 100,
-   "sku": "5KU-GB-600-BK"
+   "sku": "5KU-GB-600-BK",
+   "profile_source": null
   },
   {
    "id": "fb9ad9d1d1",
@@ -9945,15 +9947,16 @@
    "old": 172.99,
    "discount": 40,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/T/STR69611-1L.jpg",
-   "tilt": "assets/products/58099a6429_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/T/STR69611-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/T/STR69611-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 500,
-   "sku": "STR69611"
+   "sku": "STR69611",
+   "profile_source": null
   },
   {
    "id": "0338fe6321",
@@ -12271,15 +12274,16 @@
    "old": 294.99,
    "discount": 20,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/T/-/T-EAGLE-MR-1-8X24-1L.jpg",
-   "tilt": "assets/products/59ebfe1fcd_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/T/-/T-EAGLE-MR-1-8X24-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/T/-/T-EAGLE-MR-1-8X24-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 100,
-   "sku": "T-EAGLE-MR-1-8X24"
+   "sku": "T-EAGLE-MR-1-8X24",
+   "profile_source": null
   },
   {
    "id": "0caa7d9a9b",
@@ -13538,15 +13542,16 @@
    "old": 22.99,
    "discount": 15,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/L/SLR-BT02-BK-1L.jpg",
-   "tilt": "assets/products/c164b6da65_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/L/SLR-BT02-BK-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/S/L/SLR-BT02-BK-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 20,
-   "sku": "SLR-BT02-BK"
+   "sku": "SLR-BT02-BK",
+   "profile_source": null
   },
   {
    "id": "c9e411e672",
@@ -13863,13 +13868,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/N/O/NOVH-SSP2-SF-V3-1L.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/N/O/NOVH-SSP2-SF-V3-1L.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 50,
-   "sku": "NOVH-SSP2-SF-V3"
+   "sku": "NOVH-SSP2-SF-V3",
+   "profile_source": null
   },
   {
    "id": "ae92afd504",
@@ -14263,13 +14269,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF9-GRP-BCMG-GR01-1L.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/V/F/VF9-GRP-BCMG-GR01-1L.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 50,
-   "sku": "VF9-GRP-BCMG-GR01"
+   "sku": "VF9-GRP-BCMG-GR01",
+   "profile_source": null
   },
   {
    "id": "0cf8abd2f6",
@@ -19850,12 +19857,13 @@
    "tilt": null,
    "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgvgc6msy020-1l.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 50,
-   "sku": "VGC6MSY020"
+   "sku": "VGC6MSY020",
+   "profile_source": null
   },
   {
    "id": "7eec6dd40c",
@@ -20482,12 +20490,13 @@
    "tilt": null,
    "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgkj-sp01-alu-bl-1l.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 50,
-   "sku": "KJ-SP01-ALU-BL"
+   "sku": "KJ-SP01-ALU-BL",
+   "profile_source": null
   },
   {
    "id": "51a5b4f113",
@@ -25895,15 +25904,16 @@
    "old": null,
    "discount": null,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgpt123450313-1l.jpg",
-   "tilt": "assets/products/bada5997c2_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgpt123450313-1l.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/h/t/httpimg3.redwolfairsoft.comuploadproductimgpt123450313-3l.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 100,
-   "sku": "PT123450313"
+   "sku": "PT123450313",
+   "profile_source": null
   },
   {
    "id": "eda6c87e73",
@@ -26822,13 +26832,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgcct-tmhc-007-1l.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/h/t/httpimg3.redwolfairsoft.comuploadproductimgcct-tmhc-007-1l.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 100,
-   "sku": "CCT-TMHC-007"
+   "sku": "CCT-TMHC-007",
+   "profile_source": null
   },
   {
    "id": "7059f56734",
@@ -29267,15 +29278,16 @@
    "old": 49.99,
    "discount": 10,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-225-1L.jpg",
-   "tilt": "assets/products/96168a6ec9_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-225-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-225-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 50,
-   "sku": "BBP-12-225"
+   "sku": "BBP-12-225",
+   "profile_source": null
   },
   {
    "id": "a48185c8d0",
@@ -29290,15 +29302,16 @@
    "old": 49.99,
    "discount": 10,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-235-1L.jpg",
-   "tilt": "assets/products/a48185c8d0_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-235-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-235-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 100,
-   "sku": "BBP-12-235"
+   "sku": "BBP-12-235",
+   "profile_source": null
   },
   {
    "id": "1be29fa402",
@@ -29313,15 +29326,16 @@
    "old": 49.99,
    "discount": 10,
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-240-1L.jpg",
-   "tilt": "assets/products/1be29fa402_tilt.png",
-   "long": true,
+   "tilt": null,
+   "long": false,
    "pistol": false,
-   "gun": true,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-240-1L.jpg",
    "source3": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/B/B/BBP-12-240-3L.jpg",
-   "profile_index": 3,
+   "profile_index": null,
    "bought": 50,
-   "sku": "BBP-12-240"
+   "sku": "BBP-12-240",
+   "profile_source": null
   },
   {
    "id": "e5ac4da56c",
@@ -30190,13 +30204,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/G/-/G-CAPA-75SV-1L.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/G/-/G-CAPA-75SV-1L.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 500,
-   "sku": "G-CAPA-75SV"
+   "sku": "G-CAPA-75SV",
+   "profile_source": null
   },
   {
    "id": "4b50974c94",
@@ -30512,13 +30527,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/5/K/5KU-GB-489-GD-1L.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/5/K/5KU-GB-489-GD-1L.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 50,
-   "sku": "5KU-GB-489-GD"
+   "sku": "5KU-GB-489-GD",
+   "profile_source": null
   },
   {
    "id": "927ebf98ad",
@@ -30558,13 +30574,14 @@
    "image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/G/-/G-CAPA-75BK-1L.jpg",
    "tilt": null,
    "long": false,
-   "pistol": true,
-   "gun": true,
+   "pistol": false,
+   "gun": false,
    "src_image": "https://www.redwolfairsoft.com/media/catalog/product/cache/c0aade929661c750b38b5e203c555c5e/G/-/G-CAPA-75BK-1L.jpg",
    "source3": null,
    "profile_index": null,
    "bought": 100,
-   "sku": "G-CAPA-75BK"
+   "sku": "G-CAPA-75BK",
+   "profile_source": null
   },
   {
    "id": "e38c27fa9c",
