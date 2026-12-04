@@ -14,6 +14,10 @@ import os
 SRC = r"C:\Users\joseph.kee.REDWOLF\.workbuddy\clipboard-images\clipboard-2026-12-04T08-15-40-689Z-711f3365.jpg"
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "icons")
 FILL = 1.0       # square side equals the mark's long edge, so the mark is never cropped
+# The tile is drawn with border-radius:15px on a 57-78px box, so the rounded
+# corner sweeps ~4.4px inwards. Inset the mark by 8% of the tile so the play
+# triangle's corners sit inside the curve instead of being clipped by it.
+PAD = 0.08
 SIZE = 512       # final resolution (downscaled by CSS)
 
 
@@ -31,7 +35,7 @@ def main():
 
     cx, cy = (x0 + x1) / 2.0, (y0 + y1) / 2.0
     long_edge = max(x1 - x0 + 1, y1 - y0 + 1)
-    side = long_edge * FILL
+    side = (long_edge * FILL) / (1.0 - 2.0 * PAD)
     left, top = cx - side / 2.0, cy - side / 2.0
     box = (int(round(left)), int(round(top)), int(round(left + side)), int(round(top + side)))
     print("crop square", box, "side", int(round(side)))
