@@ -1,0 +1,40 @@
+{
+ "banners": [
+  {
+   "image": "assets/banners/banner01.jpg",
+   "link": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/all-deals"
+  },
+  {
+   "image": "assets/banners/banner02.jpg",
+   "link": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/all-deals"
+  },
+  {
+   "image": "assets/banners/banner03.jpg",
+   "link": "https://www.redwolfairsoft.com/ares-ots-14-groza-bullpup-gbb-airsoft-rifle.html"
+  },
+  {
+   "image": "assets/banners/banner04.jpg",
+   "link": "https://www.redwolfairsoft.com/viva-arms-bren-brno-enfield-airsoft-aeg-light-machine-gun-mk2-full-cnc.html"
+  },
+  {
+   "image": "assets/banners/banner05.jpg",
+   "link": "https://www.redwolfairsoft.com/vfc-stark-arms-fi-vanta-9-gbb-airsoft-pistol-licensed-by-fowler-industries.html"
+  },
+  {
+   "image": "assets/banners/banner06.jpg",
+   "link": "https://www.redwolfairsoft.com/vfc-ots-14-gorza-gbbr-airsoft.html"
+  },
+  {
+   "image": "assets/banners/banner07.jpg",
+   "link": "https://www.redwolfairsoft.com/brand/umarex.html?model=1154&platform=941&stock_availability=1261"
+  },
+  {
+   "image": "assets/banners/banner08.jpg",
+   "link": "https://www.redwolfairsoft.com/"
+  },
+  {
+   "image": "assets/banners/banner09.jpg",
+   "link": "https://www.redwolfairsoft.com/brand/rwa.html?brand=710&model=967&originating_armory=1104"
+  }
+ ]
+}

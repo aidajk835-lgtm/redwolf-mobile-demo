@@ -1,0 +1,674 @@
+{
+ "AIRSOFT GUN MAGAZINES": [
+  {
+   "label": "Airsoft AEP PISTOL MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-pistol-magazine/electric-aep.html"
+  },
+  {
+   "label": "GAS & CO2 PISTOL",
+   "url": "https://www.redwolfairsoft.com/airsoft-pistol-magazine/gas-co2-pistol.html"
+  },
+  {
+   "label": "GAS & CO2 REVOLVER",
+   "url": "https://www.redwolfairsoft.com/airsoft-pistol-magazine/gas-co2-revolver.html"
+  },
+  {
+   "label": "AIRSOFT AIR GUN MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-pistol-magazine/air-gun.html"
+  },
+  {
+   "label": "SPRING COCKING",
+   "url": "https://www.redwolfairsoft.com/airsoft-pistol-magazine/spring-cocking.html"
+  },
+  {
+   "label": "ELECTRIC AIRSOFT RIFLE MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-assault-rifle-magazine/electric-aeg.html"
+  },
+  {
+   "label": "AIRSOFT GAS & CO2 RIFLE MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-assault-rifle-magazine/gas-co2-rifle.html"
+  },
+  {
+   "label": "PTW AIRSOFT RIFLE MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-assault-rifle-magazine/ptw.html"
+  },
+  {
+   "label": "AIRSOFT MAGAZINE ADAPTERS",
+   "url": "https://www.redwolfairsoft.com/magazine-part/adapter.html"
+  },
+  {
+   "label": "FOLLOWER & SPRING",
+   "url": "https://www.redwolfairsoft.com/magazine-part/follower-spring.html"
+  },
+  {
+   "label": "GAS LIP SEAL",
+   "url": "https://www.redwolfairsoft.com/magazine-part/gas-lip-seal.html"
+  },
+  {
+   "label": "AIRSOFT MAGAZINE BASE",
+   "url": "https://www.redwolfairsoft.com/magazine-part/magazine-base.html"
+  },
+  {
+   "label": "AIRSOFT MAGAZINE CASE",
+   "url": "https://www.redwolfairsoft.com/magazine-part/magazine-case.html"
+  },
+  {
+   "label": "AIRSOFT MAGAZINE CLAMP",
+   "url": "https://www.redwolfairsoft.com/magazine-part/magazine-clamp.html"
+  },
+  {
+   "label": "AIRSOFT MAGAZINE PULL TAB",
+   "url": "https://www.redwolfairsoft.com/magazine-part/magazine-pull-tab.html"
+  },
+  {
+   "label": "AIRSOFT VALVES & O-RINGS",
+   "url": "https://www.redwolfairsoft.com/magazine-part/valves-o-rings.html"
+  },
+  {
+   "label": "ELECTRIC (AEG)",
+   "url": "https://www.redwolfairsoft.com/airsoft-smg-magazine-pouch/electric-aeg.html"
+  },
+  {
+   "label": "AIRSOFT GAS & CO2 SMG MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-smg-magazine-pouch/gas-co2-smg.html"
+  },
+  {
+   "label": "AIRSOFT AIR GUN MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-smg-magazine-pouch/air-gun.html"
+  },
+  {
+   "label": "AIRSOFT AEG SNIPER RIFLE MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-sniper-rifle-magazine/electric-aeg.html"
+  },
+  {
+   "label": "AIRSOFT GAS & CO2 SNIPER RIFLE MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-sniper-rifle-magazine/gas-co2.html"
+  },
+  {
+   "label": "SPRING COCKING",
+   "url": "https://www.redwolfairsoft.com/airsoft-sniper-rifle-magazine/spring-cocking.html"
+  },
+  {
+   "label": "AIRSOFT SHOTGUN SHELLS",
+   "url": "https://www.redwolfairsoft.com/airsoft-shotgun-magazine/shell.html"
+  },
+  {
+   "label": "AIRSOFT SHOTGUN MAGAZINE",
+   "url": "https://www.redwolfairsoft.com/airsoft-shotgun-magazine/magazine.html"
+  },
+  {
+   "label": "AIRSOFT SHOTGUN GAS TANK",
+   "url": "https://www.redwolfairsoft.com/airsoft-shotgun-magazine/airsoft-shotgun-gas-tank.html"
+  },
+  {
+   "label": "AIRSOFT SHOTGUN MAGAZINE TUBE",
+   "url": "https://www.redwolfairsoft.com/airsoft-shotgun-magazine/airsoft-shotgun-magazine-tube.html"
+  },
+  {
+   "label": "AIRSOFT LMG GAS TANK",
+   "url": "https://www.redwolfairsoft.com/airsoft-heavy-machine-gun-magazine/airsoft-lmg-gas-tank.html"
+  },
+  {
+   "label": "AIRSOFT MODEL GUN MAGAZINES",
+   "url": "https://www.redwolfairsoft.com/magazines-shells/airsoft-model-gun-magazines.html"
+  }
+ ],
+ "AIRSOFT PARTS": [
+  {
+   "label": "BLOWBACK UNITS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/blowback-units"
+  },
+  {
+   "label": "AIRSOFT GUN BOLTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/gun-bolts"
+  },
+  {
+   "label": "AIRSOFT GEARBOX & PARTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/gearbox"
+  },
+  {
+   "label": "AIRSOFT HAMMER & SEAR",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/hammer-sear"
+  },
+  {
+   "label": "HOP UP & PARTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/hop-up-parts"
+  },
+  {
+   "label": "HOP UP BUCKING",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/hop-up-rubber"
+  },
+  {
+   "label": "HPA ENGINE",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/hpa-engine"
+  },
+  {
+   "label": "AIRSOFT INNER BARREL",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/barrel"
+  },
+  {
+   "label": "MOSFET & ECU",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/mosfet-ecu"
+  },
+  {
+   "label": "AIRSOFT MOTORS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/motor"
+  },
+  {
+   "label": "AIRSOFT NOZZLES & VALVES",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/nozzle"
+  },
+  {
+   "label": "AIRSOFT PISTONS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/piston"
+  },
+  {
+   "label": "AIRSOFT SPRING GUIDES",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/spring-guide"
+  },
+  {
+   "label": "AIRSOFT SPRINGS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/spring"
+  },
+  {
+   "label": "AIRSOFT TRIGGER PARTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/trigger"
+  },
+  {
+   "label": "AIRSOFT PISTONS & CYLINDERS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/internal/spring-piston-cylinder"
+  },
+  {
+   "label": "AIRSOFT THREADED BARREL ADAPTER",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/barrel-thread-adapter"
+  },
+  {
+   "label": "AIRSOFT CONVERSION KITS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/conversion-kits"
+  },
+  {
+   "label": "AIRSOFT PISTOL GRIPS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/pistol-grips"
+  },
+  {
+   "label": "AIRSOFT RECEIVER  & PARTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/receiver"
+  },
+  {
+   "label": "AIRSOFT HANDGUARD & RAILS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/handguards-rails"
+  },
+  {
+   "label": "AIRSOFT SAFETY SELECTORS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/safety-selectors"
+  },
+  {
+   "label": "HPA AIRSOFT KITS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/hpa-systems"
+  },
+  {
+   "label": "AIRSOFT MAGWELLS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/mag-wells"
+  },
+  {
+   "label": "AIRSOFT SLIDES & FRAMES",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/slides-frames"
+  },
+  {
+   "label": "AIRSOFT MAGAZINE RELEASE",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/mag-release"
+  },
+  {
+   "label": "AIRSOFT GUN STOCKS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/stock"
+  },
+  {
+   "label": "AIRSOFT FOREGRIPS",
+   "url": "https://www.redwolfairsoft.com/airsoft-parts/external/foregrip"
+  }
+ ],
+ "AIRSOFT ACCESSORIES": [
+  {
+   "label": "AIRSOFT BIPOD",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/bipod"
+  },
+  {
+   "label": "FLASHLIGHT AND LASER",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/lights-lasers"
+  },
+  {
+   "label": "AIRSOFT SCOPES AND SIGHTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/airsoft-scopes"
+  },
+  {
+   "label": "MAINTENANCE & DISPLAY",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/maintenance-display"
+  },
+  {
+   "label": "SUPPRESSORS & SILENCERS",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/suppressor"
+  },
+  {
+   "label": "AIRSOFT GRENADES AND MINES",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/grenade-mine"
+  },
+  {
+   "label": "CAMO GUN SKINS",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/gun-skins-camo-stencil"
+  },
+  {
+   "label": "CAMO GUN STENCILS",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/gun-camo-stencil"
+  },
+  {
+   "label": "REVOLVER CYLINDER",
+   "url": "https://www.redwolfairsoft.com/airsoft-accessories/revolver-cylinder"
+  }
+ ],
+ "BB BATTERY GAS": [
+  {
+   "label": "AIRSOFT BATTERY ADAPTER",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/adapter.html"
+  },
+  {
+   "label": "AIRSOFT BATTERY BOX",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/storage.html"
+  },
+  {
+   "label": "AIRSOFT BATTERY CHARGER",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/charger.html"
+  },
+  {
+   "label": "AIRSOFT BATTERY CELL",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/cell.html"
+  },
+  {
+   "label": "LITHIUM POLYMER (LIPO)",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/lithium-polymer-lipo.html"
+  },
+  {
+   "label": "LITHIUM ION (LI-ION)",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/lithium-ion-li-ion.html"
+  },
+  {
+   "label": "NICKEL CADIUM (NICD)",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/nickel-cadium-nicd.html"
+  },
+  {
+   "label": "NICKEL METAL HYDRIDE (NIMH)",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/nickel-metal-hydride-nimh.html"
+  },
+  {
+   "label": "AIRSOFT BATTERY CONNECTOR",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/plug.html"
+  },
+  {
+   "label": "AIRSOFT BATTERY WIRE",
+   "url": "https://www.redwolfairsoft.com/airsoft-battery/wire.html"
+  },
+  {
+   "label": "4.5MM",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/4-5mm.html"
+  },
+  {
+   "label": "6mm AIRSOFT BBs",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/6mm.html"
+  },
+  {
+   "label": "6MM (BIO)",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/6mm-bio.html"
+  },
+  {
+   "label": "6MM (TRACER)",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/6mm-tracer.html"
+  },
+  {
+   "label": "8MM",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/8mm.html"
+  },
+  {
+   "label": "AIRSOFT SPEED LOADER",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/airsoft-speed-loader.html"
+  },
+  {
+   "label": "BB BOTTLE",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/bottle.html"
+  },
+  {
+   "label": "GEL BLASTER BALLS",
+   "url": "https://www.redwolfairsoft.com/airsoft-bbs/gel-blaster-balls.html"
+  },
+  {
+   "label": "GREEN GAS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gas/green-gas.html"
+  },
+  {
+   "label": "CO2 CHARGER",
+   "url": "https://www.redwolfairsoft.com/airsoft-gas/co2-charger.html"
+  },
+  {
+   "label": "CO2 CARTRIDGE",
+   "url": "https://www.redwolfairsoft.com/airsoft-gas/co2-cartridge.html"
+  },
+  {
+   "label": "AIRSOFT GAS ADAPTER",
+   "url": "https://www.redwolfairsoft.com/airsoft-gas/adapter.html"
+  },
+  {
+   "label": "HFC134A GAS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gas/hfc134.html"
+  }
+ ],
+ "GEAR & APPAREL": [
+  {
+   "label": "AIRSOFT OUTFITS & BDU",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-outfits-bdu"
+  },
+  {
+   "label": "AIRSOFT BAGS, POUCHES, & CASES",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-bags"
+  },
+  {
+   "label": "AIRSOFT BATTLE BELTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-belts"
+  },
+  {
+   "label": "AIRSOFT TACTICAL HOLSTERS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-holsters"
+  },
+  {
+   "label": "WEAPONS RETENTION CATCH",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-retention-straps"
+  },
+  {
+   "label": "AIRSOFT TACTICAL SLINGS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-slings"
+  },
+  {
+   "label": "SLING MOUNT",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/sling-mount"
+  },
+  {
+   "label": "AIRSOFT LANYARDS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-lanyards"
+  },
+  {
+   "label": "PLATE CARRIERS AND CHEST RIGS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-carriers-harnesses"
+  },
+  {
+   "label": "AIRSOFT COMMS GEAR",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-comms"
+  },
+  {
+   "label": "PROTECTIVE AIRSOFT GEAR",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-protection"
+  },
+  {
+   "label": "SURVIVAL GEAR",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-survival-gear"
+  },
+  {
+   "label": "AIRSOFT CAMERAS & MOUNTS",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/cameras-mounts"
+  },
+  {
+   "label": "Airsoft Masks",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-mask-eyewear.html"
+  },
+  {
+   "label": "Airsoft Grenades",
+   "url": "https://www.redwolfairsoft.com/airsoft-gear/airsoft-grenade.html"
+  }
+ ],
+ "CUSTOM SERVICES": [
+  {
+   "label": "PAINT SERVICES",
+   "url": "https://www.redwolfairsoft.com/services/paint-services"
+  },
+  {
+   "label": "LASER ENGRAVING",
+   "url": "https://www.redwolfairsoft.com/services/laser-engraving"
+  },
+  {
+   "label": "CERAKOTE SERVICES",
+   "url": "https://www.redwolfairsoft.com/services/cerakote-services"
+  },
+  {
+   "label": "AIRSOFT UPGRADE SERVICES",
+   "url": "https://www.redwolfairsoft.com/services/airsoft-upgrade-services"
+  }
+ ],
+ "SHOP BY BRAND": [
+  {
+   "label": "Tokyo Marui",
+   "url": "https://www.redwolfairsoft.com/brand/tokyo-marui.html"
+  },
+  {
+   "label": "Krytac",
+   "url": "https://www.redwolfairsoft.com/brand/krytac.html"
+  },
+  {
+   "label": "Novritsch",
+   "url": "https://www.redwolfairsoft.com/brand/novritsch.html"
+  },
+  {
+   "label": "Umarex",
+   "url": "https://www.redwolfairsoft.com/brand/umarex.html"
+  },
+  {
+   "label": "Cybergun",
+   "url": "https://www.redwolfairsoft.com/brand/cybergun.html"
+  },
+  {
+   "label": "Strike Industries",
+   "url": "https://www.redwolfairsoft.com/brand/strike-industries.html"
+  },
+  {
+   "label": "Ronin Tactics",
+   "url": "https://www.redwolfairsoft.com/brand/ronin-tactics.html"
+  },
+  {
+   "label": "Acetech",
+   "url": "https://www.redwolfairsoft.com/brand/acetech.html"
+  },
+  {
+   "label": "Holosun",
+   "url": "https://www.redwolfairsoft.com/brand/holosun.html"
+  },
+  {
+   "label": "VFC Airsoft",
+   "url": "https://www.redwolfairsoft.com/brand/vfc.html"
+  },
+  {
+   "label": "GHK Airsoft",
+   "url": "https://www.redwolfairsoft.com/brand/ghk.html"
+  },
+  {
+   "label": "G&G Airsoft",
+   "url": "https://www.redwolfairsoft.com/brand/g-g.html"
+  }
+ ],
+ "BEST SELLERS": [
+  {
+   "label": "SHOP ALL BEST SELLERS",
+   "url": "https://www.redwolfairsoft.com/best-sellers.html"
+  },
+  {
+   "label": "AIRSOFT GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns"
+  },
+  {
+   "label": "AIRSOFT DEALS",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/all-deals"
+  },
+  {
+   "label": "NEW ARRIVALS",
+   "url": "https://www.redwolfairsoft.com/new.html"
+  }
+ ],
+ "AIRSOFT DEALS": [
+  {
+   "label": "CHEAP AIRSOFT GUNS",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/cheap-airsoft-guns.html"
+  },
+  {
+   "label": "GUNS UNDER $100",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/guns-under-100.html"
+  },
+  {
+   "label": "GUNS UNDER $200",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/guns-under-200.html"
+  },
+  {
+   "label": "AIRSOFT FOR KIDS",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/airsoft-for-kids.html"
+  },
+  {
+   "label": "COUPONS",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/coupons.html"
+  },
+  {
+   "label": "SALE",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/sale.html"
+  },
+  {
+   "label": "See more",
+   "url": "https://www.redwolfairsoft.com/shop-all-airsoft-deals/all-deals"
+  }
+ ],
+ "AIRSOFT GUNS": [
+  {
+   "label": "BY BUILD",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build"
+  },
+  {
+   "label": "SHOP ALL GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/shop-all-guns"
+  },
+  {
+   "label": "AIRSOFT PISTOLS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-pistols"
+  },
+  {
+   "label": "AIRSOFT REVOLVERS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-revolvers"
+  },
+  {
+   "label": "AIRSOFT RIFLES",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-rifles"
+  },
+  {
+   "label": "AIRSOFT SNIPERS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-snipers"
+  },
+  {
+   "label": "AIRSOFT SHOT GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns"
+  },
+  {
+   "label": "AIRSOFT MACHINE GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-machine-guns"
+  },
+  {
+   "label": "AIRSOFT SMG",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-smg"
+  },
+  {
+   "label": "AIRSOFT GRENADE LAUNCHERS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-build/airsoft-grenade-launchers"
+  },
+  {
+   "label": "BY PLATFORM",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform"
+  },
+  {
+   "label": "SPRING GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform/spring-guns"
+  },
+  {
+   "label": "CO2 GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform/co2-guns"
+  },
+  {
+   "label": "GAS GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform/gas-guns"
+  },
+  {
+   "label": "ELECTRIC GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform/electric-guns"
+  },
+  {
+   "label": "AIR GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform/air-guns"
+  },
+  {
+   "label": "HPA GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-platform/hpa-guns"
+  },
+  {
+   "label": "BY MODEL",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model"
+  },
+  {
+   "label": "SHOP ALL GUNS BY MODEL",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/shop-all-guns-by-model"
+  },
+  {
+   "label": "AIRSOFT GLOCK",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/airsoft-glock"
+  },
+  {
+   "label": "AIRSOFT 1911",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/airsoft-1911"
+  },
+  {
+   "label": "AIRSOFT HI CAPA",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/airsoft-hi-capa"
+  },
+  {
+   "label": "AIRSOFT SCAR",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/airsoft-scar"
+  },
+  {
+   "label": "AIRSOFT M4  / AR 15",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/airsoft-m4-ar-15"
+  },
+  {
+   "label": "AIRSOFT AK47",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/by-model/airsoft-ak47"
+  },
+  {
+   "label": "OTHER GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns"
+  },
+  {
+   "label": "PTW GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns/ptw-guns"
+  },
+  {
+   "label": "ANIME SCIFI AIRSOFT GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns/anime-scifi-airsoft-guns"
+  },
+  {
+   "label": "NERF GUNS & GEL BLASTER",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns/nerf-guns-gel-blaster"
+  },
+  {
+   "label": "MINI AIRSOFT GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns/mini-airsoft-guns"
+  },
+  {
+   "label": "MODEL GUNS",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns/model-guns"
+  },
+  {
+   "label": "AIRSOFT BONEYARD",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns/other-guns/airsoft-boneyard"
+  },
+  {
+   "label": "SIG SAUER M17 & M18",
+   "url": "https://www.redwolfairsoft.com/airsoft-guns"
+  }
+ ]
+}

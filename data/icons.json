@@ -1,0 +1,49 @@
+{
+ "icons": [
+  {
+   "label": "REDWOLF TV",
+   "image": "assets/icons/redwolftv_white.jpg",
+   "link": "https://www.youtube.com/@redwolfairsoft/videos"
+  },
+  {
+   "label": "ELECTRIC AIRSOFT RIFLE",
+   "image": "assets/icons/icon01.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/airsoft-rifles/electric-rifles"
+  },
+  {
+   "label": "AIRSOFT GAS RIFLE",
+   "image": "assets/icons/icon02.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/airsoft-rifles/gas-rifles"
+  },
+  {
+   "label": "AIRSOFT GAS PISTOL",
+   "image": "assets/icons/icon03.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/airsoft-pistols/gas-blowback-pistols"
+  },
+  {
+   "label": "AIRSOFT CO2 PISTOL",
+   "image": "assets/icons/icon04.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/co2-airsoft-guns"
+  },
+  {
+   "label": "AIRSOFT REVOLVER",
+   "image": "assets/icons/icon05.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/airsoft-revolvers"
+  },
+  {
+   "label": "AIRSOFT SNIPER RIFLE",
+   "image": "assets/icons/icon06.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/airsoft-snipers"
+  },
+  {
+   "label": "AIRSOFT SHOTGUN",
+   "image": "assets/icons/icon07.jpg",
+   "link": "https://www.redwolfairsoft.com/guns/airsoft-shotguns"
+  },
+  {
+   "label": "AIRSOFT GRENADE LAUNCHER",
+   "image": "assets/icons/icon08.jpg",
+   "link": "https://www.redwolfairsoft.com/airsoft-accessories/grenade-launcher"
+  }
+ ]
+}
