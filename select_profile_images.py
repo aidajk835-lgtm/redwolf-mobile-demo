@@ -38,6 +38,10 @@ WHOLE_GUN_RE = re.compile(r'''
   |\bgbb\b|\bgbbr\b|\baeg\b|airsoft\ gun
 ''', re.I | re.X)
 LONG_RE = re.compile(r'rifle|smg|sniper|shotgun|grenade launcher|machine gun|lmg|bullpup|carbine|pdw|bren|thompson|groza|p90|mp5|mp7|scar|hk416|ak74|m4|ar-?15|vks|barret|srs|mws|sbr|dmr|\b416\b', re.I)
+# User rule (2026-12-04): a listing with "tracer" in the descriptive part of its
+# name is ~90% an accessory/other, not a firearm. Applied to the *head* only, so
+# "5KU Shotgun Blaster Tracer" is 'other' while "MCX GBBR w/ Tracer" stays a gun.
+TRACER_RE = re.compile(r'tracer', re.I)
 IMAGE_OVERRIDES = [
     ('NOVH-SSP1-GBB', 2),
     ('ACT-4580750660106', 2),
@@ -83,6 +87,10 @@ def is_gun_product(name):
     """
     head = _head(name)
     if not head:
+        return False
+    # "tracer" in the product's own description almost always means a tracer unit,
+    # tracer BBs or a tracer-equipped suppressor - never the whole gun.
+    if TRACER_RE.search(head):
         return False
     # checked against the head only: "Pistol w/ Conversion Kit" is still a pistol
     if NON_GUN_RE.search(head):
